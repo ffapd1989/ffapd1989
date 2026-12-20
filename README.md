@@ -26,18 +26,15 @@ The repositories here are my toys, utilities and tools, the ones under "Misc sof
 
 _Os repositórios daqui são meus brinquedos, utilitários e ferramentas, os que ficam em "Misc software" no devensor.dev. As coisas da Defensoria Pública estão todas no repositório institucional._
 
-<div align="center">
-
-<a href="https://github.com/ffapd1989/tuacasa"><img alt="Tua Casa: your home on the Stream Deck" width="900" src="assets/shots/tua-casa.png" /></a>
-
-</div>
-
-**[Tua Casa](https://github.com/ffapd1989/tuacasa)**: a Stream Deck plugin for Tuya devices, the ones that run from the Smart Life and Tuya Smart apps. Lights, sockets, wall switches and blinds, straight over your home network, with live state on every key. Free on the [Elgato Marketplace](https://marketplace.elgato.com/product/tua-casa-6cea9a78-5744-491b-886a-fbcbb99b672a).
-
-_Plugin de Stream Deck para aparelhos Tuya, os mesmos dos aplicativos Smart Life e Tuya Smart. Luzes, tomadas, interruptores e persianas, direto pela rede de casa, com o estado ao vivo em cada tecla. De graça no [Elgato Marketplace](https://marketplace.elgato.com/product/tua-casa-6cea9a78-5744-491b-886a-fbcbb99b672a)._
-
 <table>
 <tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/ffapd1989/tuacasa"><img alt="Tua Casa: your home on the Stream Deck" src="assets/shots/tua-casa.png" /></a>
+<br /><br />
+<b><a href="https://github.com/ffapd1989/tuacasa">Tua Casa</a></b>: a Stream Deck plugin for Tuya devices, the ones that run from the Smart Life and Tuya Smart apps. Lights, sockets, wall switches and blinds, straight over your home network, with live state on every key. Free on the <a href="https://marketplace.elgato.com/product/tua-casa-6cea9a78-5744-491b-886a-fbcbb99b672a">Elgato Marketplace</a>.
+<br /><br />
+<i>Plugin de Stream Deck para aparelhos Tuya, os mesmos dos aplicativos Smart Life e Tuya Smart. Luzes, tomadas, interruptores e persianas, direto pela rede de casa, com o estado ao vivo em cada tecla. De graça no <a href="https://marketplace.elgato.com/product/tua-casa-6cea9a78-5744-491b-886a-fbcbb99b672a">Elgato Marketplace</a>.</i>
+</td>
 <td width="50%" valign="top" align="center">
 <a href="https://github.com/ffapd1989/sdplugin-transcritranslator"><img alt="TranscriTranslator: press, speak, press again" src="assets/shots/transcritranslator.png" /></a>
 <br /><br />
@@ -45,12 +42,21 @@ _Plugin de Stream Deck para aparelhos Tuya, os mesmos dos aplicativos Smart Life
 <br /><br />
 <i>Ditado por voz numa tecla do Stream Deck. Transcreve, traduz para 28 idiomas ou reescreve. BYOK (bring your own key): funciona com a sua chave da OpenAI, sem servidor no meio. No <a href="https://marketplace.elgato.com/product/transcritranslator-880a4449-1857-4d98-9cb0-b1c295684126">Elgato Marketplace</a>.</i>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top" align="center">
 <a href="https://github.com/ffapd1989/voice-note-transcriber"><img alt="TranscriZap: a WhatsApp voice note turned into text" src="assets/shots/transcrizap.png" /></a>
 <br /><br />
 <b><a href="https://github.com/ffapd1989/voice-note-transcriber">TranscriZap</a></b>: a Windows app. Drop a WhatsApp voice note and get clean text back, transcribed with OpenAI's Whisper API.
 <br /><br />
 <i>Um app de Windows. Arraste o áudio do WhatsApp e receba o texto limpo, transcrito pela API Whisper da OpenAI.</i>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/ffapd1989/claudio-o-sinaleiro"><img alt="Claudio, o Sinaleiro: Claude Code cards in the corner of the screen" src="assets/shots/sinaleiro.png" /></a>
+<br /><br />
+<b><a href="https://github.com/ffapd1989/claudio-o-sinaleiro">Claudio, o Sinaleiro</a></b>: a Windows program that keeps telling you how each Claude Code session is doing, with nice little notifications in the corner of the screen: when a session asks for permission, asks a question or finishes its turn.
+<br /><br />
+<i>Programa de Windows que vai avisando como está cada sessão do Claude Code, com notificações bonitinhas no canto da tela: quando a sessão pede permissão, faz uma pergunta ou termina a vez.</i>
 </td>
 </tr>
 </table>
