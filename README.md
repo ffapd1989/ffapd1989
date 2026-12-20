@@ -1,6 +1,10 @@
 <div align="center">
 
-<a href="https://devensor.dev"><img alt="devensor.dev, Felipe Drummond's site · o site de Felipe Drummond" width="900" src="https://devensor.dev/og.png" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.jpg" />
+  <img alt="Felipe Drummond, devensor.dev: public defender by calling, wannabe dev for fun and nerd by birth." width="900" src="assets/banner-light.jpg" />
+</picture>
 
 [![devensor.dev](https://img.shields.io/badge/site-devensor.dev-2f9e5b?style=for-the-badge)](https://devensor.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Felipe_Drummond-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/felipe-drummond-607184131/) [![E-mail](https://img.shields.io/badge/e--mail-felipe@devensor.dev-555?style=for-the-badge)](mailto:felipe@devensor.dev)
 
@@ -10,22 +14,43 @@
 
 ## 👋 About me · Sobre mim
 
-Public defender by calling, wannabe dev for fun and nerd by birth.<br>
-_Defensor Público por vocação, pseudodev por diversão e nerd de nascimento._
+I use AI to build solutions for the Public Defender's Office of Rio Grande do Sul, Brazil. Everything else lives at **[devensor.dev](https://devensor.dev/en/)**: come take a look.
 
-I use AI to build solutions for the Public Defender's Office of Rio Grande do Sul, Brazil.<br>
-_Programo com IA soluções para a Defensoria Pública do Rio Grande do Sul._
-
-Everything else lives at **[devensor.dev](https://devensor.dev/en/)**: come take a look.<br>
-_O resto mora no **[devensor.dev](https://devensor.dev)**: venha dar uma olhada._
+_Programo com IA soluções para a Defensoria Pública do Rio Grande do Sul. O resto mora no **[devensor.dev](https://devensor.dev)**: venha dar uma olhada._
 
 ---
 
-## 📦 Public projects · Projetos públicos
+## 🧰 Misc apps
 
-| Project · Projeto | What it is · O que é | Stack |
-| :-- | :-- | :-- |
-| **[Tua Casa](https://github.com/ffapd1989/tuacasa)**<br><sub>[Elgato Marketplace](https://marketplace.elgato.com/product/tua-casa-6cea9a78-5744-491b-886a-fbcbb99b672a)</sub> | Lights, sockets, wall switches and blinds on a Stream Deck key, over the local network.<br>_Luzes, tomadas, interruptores e persianas numa tecla do Stream Deck, pela rede local._ | Stream Deck · Python · TypeScript |
-| **[TranscriTranslator](https://github.com/ffapd1989/sdplugin-transcritranslator)**<br><sub>[Elgato Marketplace](https://marketplace.elgato.com/product/transcritranslator-880a4449-1857-4d98-9cb0-b1c295684126)</sub> | Voice dictation on a Stream Deck key: transcribe, translate or rewrite.<br>_Ditado por voz numa tecla do Stream Deck: transcreve, traduz ou reescreve._ | Stream Deck · TypeScript |
-| **[TranscriZap](https://github.com/ffapd1989/voice-note-transcriber)** | Drop a WhatsApp voice note and get clean text back.<br>_Arraste o áudio do WhatsApp e receba o texto limpo._ | Python · Windows |
-| **[Eligibility Calculator · Calculadora de Hipossuficiência](https://github.com/ffapd1989/calculadoraHipo)** | Household income and number of dependants: whether someone meets the Public Defender's Office means test.<br>_Renda da família e número de dependentes: se a pessoa está dentro do critério de atendimento da Defensoria._ | JavaScript |
+The repositories here are my toys, utilities and tools, the ones under "Misc software" on devensor.dev. The Public Defender's Office work is all in the institutional repository.
+
+_Os repositórios daqui são meus brinquedos, utilitários e ferramentas, os que ficam em "Misc software" no devensor.dev. As coisas da Defensoria Pública estão todas no repositório institucional._
+
+<div align="center">
+
+<a href="https://github.com/ffapd1989/tuacasa"><img alt="Tua Casa: your home on the Stream Deck" width="900" src="assets/shots/tua-casa.png" /></a>
+
+</div>
+
+**[Tua Casa](https://github.com/ffapd1989/tuacasa)**: a Stream Deck plugin for Tuya devices, the ones that run from the Smart Life and Tuya Smart apps. Lights, sockets, wall switches and blinds, straight over your home network, with live state on every key. Free on the [Elgato Marketplace](https://marketplace.elgato.com/product/tua-casa-6cea9a78-5744-491b-886a-fbcbb99b672a).
+
+_Plugin de Stream Deck para aparelhos Tuya, os mesmos dos aplicativos Smart Life e Tuya Smart. Luzes, tomadas, interruptores e persianas, direto pela rede de casa, com o estado ao vivo em cada tecla. De graça no [Elgato Marketplace](https://marketplace.elgato.com/product/tua-casa-6cea9a78-5744-491b-886a-fbcbb99b672a)._
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/ffapd1989/sdplugin-transcritranslator"><img alt="TranscriTranslator: press, speak, press again" src="assets/shots/transcritranslator.png" /></a>
+<br /><br />
+<b><a href="https://github.com/ffapd1989/sdplugin-transcritranslator">TranscriTranslator</a></b>: voice dictation on a Stream Deck key. It transcribes, translates into 28 languages or rewrites. BYOK (bring your own key): it runs on your own OpenAI key, with no server in between. On the <a href="https://marketplace.elgato.com/product/transcritranslator-880a4449-1857-4d98-9cb0-b1c295684126">Elgato Marketplace</a>.
+<br /><br />
+<i>Ditado por voz numa tecla do Stream Deck. Transcreve, traduz para 28 idiomas ou reescreve. BYOK (bring your own key): funciona com a sua chave da OpenAI, sem servidor no meio. No <a href="https://marketplace.elgato.com/product/transcritranslator-880a4449-1857-4d98-9cb0-b1c295684126">Elgato Marketplace</a>.</i>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/ffapd1989/voice-note-transcriber"><img alt="TranscriZap: a WhatsApp voice note turned into text" src="assets/shots/transcrizap.png" /></a>
+<br /><br />
+<b><a href="https://github.com/ffapd1989/voice-note-transcriber">TranscriZap</a></b>: a Windows app. Drop a WhatsApp voice note and get clean text back, transcribed with OpenAI's Whisper API.
+<br /><br />
+<i>Um app de Windows. Arraste o áudio do WhatsApp e receba o texto limpo, transcrito pela API Whisper da OpenAI.</i>
+</td>
+</tr>
+</table>
