@@ -52,9 +52,9 @@ _Os repositórios daqui são meus brinquedos, utilitários e ferramentas, os que
 <i>Um app de Windows. Arraste o áudio do WhatsApp e receba o texto limpo, transcrito pela API Whisper da OpenAI.</i>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/ffapd1989/claudio-o-sinaleiro"><img alt="Claudio, o Sinaleiro: Claude Code cards in the corner of the screen" src="assets/shots/sinaleiro.png" /></a>
+<a href="https://github.com/ffapd1989/claudio-o-sinaleiro"><img alt="Sinaleiro: Claude Code cards in the corner of the screen" src="assets/shots/sinaleiro.png" /></a>
 <br /><br />
-<b><a href="https://github.com/ffapd1989/claudio-o-sinaleiro">Claudio, o Sinaleiro</a></b>: a Windows program that keeps telling you how each Claude Code session is doing, with nice little notifications in the corner of the screen: when a session asks for permission, asks a question or finishes its turn. <a href="https://github.com/ffapd1989/claudio-o-sinaleiro/releases/latest/download/Sinaleiro.exe">Download for Windows</a>. The executable is not signed: the first time, Windows asks whether to run it. Click "More info" and then "Run anyway".
+<b><a href="https://github.com/ffapd1989/claudio-o-sinaleiro">Sinaleiro</a></b>: a Windows program that keeps telling you how each Claude Code session is doing, with nice little notifications in the corner of the screen: when a session asks for permission, asks a question or finishes its turn. <a href="https://github.com/ffapd1989/claudio-o-sinaleiro/releases/latest/download/Sinaleiro.exe">Download for Windows</a>. The executable is not signed: the first time, Windows asks whether to run it. Click "More info" and then "Run anyway".
 <br /><br />
 <i>Programa de Windows que vai avisando como está cada sessão do Claude Code, com notificações bonitinhas no canto da tela: quando a sessão pede permissão, faz uma pergunta ou termina a vez. <a href="https://github.com/ffapd1989/claudio-o-sinaleiro/releases/latest/download/Sinaleiro.exe">Baixar para Windows</a>. O executável não é assinado: na primeira vez, o Windows pergunta se pode abri-lo. É só clicar em "Mais informações" e depois em "Executar assim mesmo".</i>
 </td>
