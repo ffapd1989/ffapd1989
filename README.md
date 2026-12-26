@@ -38,15 +38,15 @@ _Meus três projetos principais são extensões de Chrome para o Portal da Defen
 
 ## 🏛️ Public defense management · Gestão da Defensoria
 
-I also developed two important management systems for departments of the Public Defender's Office.
+I also develop and maintain two important management systems for departments of the Public Defender's Office, in collaboration with the IT Directorate's systems unit.
 
-- **[Completivos](https://devensor.dev/en/projects/completivos/)**: HR management for better-targeted substitutions, with an active search for who can take each one.
-- **[Centrais](https://devensor.dev/en/projects/centrais/)**: assigns defenders to urgent matters outside court hours, from sign-up to payment. A team effort, now maintained by the IT Directorate's systems unit.
+- **[Completivos](https://devensor.dev/en/projects/completivos/)**: HR management for better-targeted substitutions, with an active search for who can take each one. More on [devensor.dev](https://devensor.dev/en/projects/completivos/).
+- **[Centrais](https://devensor.dev/en/projects/centrais/)**: assigns defenders to urgent matters outside court hours, from sign-up to payment. More on [devensor.dev](https://devensor.dev/en/projects/centrais/).
 
-_Também desenvolvi dois sistemas setoriais de gestão importantes para a Defensoria Pública._
+_Também desenvolvo e mantenho, em colaboração com a unidade de sistemas da DTI, dois sistemas setoriais de gestão importantes para a Defensoria Pública._
 
-- _**[Completivos](https://devensor.dev/projetos/completivos/)**: gerenciamento de RH para substituições mais assertivas, com busca ativa por quem pode fazer cada uma._
-- _**[Centrais](https://devensor.dev/projetos/centrais/)**: alocação de defensores(as) para atendimentos de urgência no contraturno forense, desde a inscrição até o pagamento. Feito em equipe e hoje mantido pela unidade de sistemas da DTI._
+- _**[Completivos](https://devensor.dev/projetos/completivos/)**: gerenciamento de RH para substituições mais assertivas, com busca ativa por quem pode fazer cada uma. Mais no [devensor.dev](https://devensor.dev/projetos/completivos/)._
+- _**[Centrais](https://devensor.dev/projetos/centrais/)**: alocação de defensores(as) para atendimentos de urgência no contraturno forense, desde a inscrição até o pagamento. Mais no [devensor.dev](https://devensor.dev/projetos/centrais/)._
 
 ---
 
