@@ -36,7 +36,7 @@ _Meus três projetos principais são extensões de Chrome para o Portal da Defen
 
 ---
 
-## 🏛️ Public defense management · Gestão da Defensoria
+## 🏛️ Public Defender's Office management · Gestão da Defensoria
 
 I also develop and maintain two important management systems for departments of the Public Defender's Office of the State of Rio Grande do Sul, Brazil, in collaboration with the IT Directorate's systems unit.
 
