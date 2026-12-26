@@ -14,9 +14,13 @@
 
 ## 👋 About me · Sobre mim
 
-I use AI to build solutions for the Public Defender's Office of the State of Rio Grande do Sul, Brazil. In Brazil, public defenders handle civil as well as criminal cases, providing free legal aid to people who cannot afford a lawyer. Everything else lives at **[devensor.dev](https://devensor.dev/en/)**: come take a look.
+I have been a public defender since 2017, and I use AI to build solutions for the Public Defender's Office of the State of Rio Grande do Sul, Brazil: access-to-justice tools, data dashboards and internal management systems. I am not a professional programmer: I draw on what I know from inside the institution. In Brazil, public defenders handle civil as well as criminal cases, providing free legal aid to people who cannot afford a lawyer.
 
-_Programo com IA soluções para a Defensoria Pública do Estado do Rio Grande do Sul. O resto mora no **[devensor.dev](https://devensor.dev)**: venha dar uma olhada._
+Everything else lives at **[devensor.dev](https://devensor.dev/en/)**: come take a look.
+
+_Sou Defensor Público desde 2017 e programo com IA soluções para a Defensoria Pública do Estado do Rio Grande do Sul: ferramentas de acesso à justiça, painéis de dados e sistemas de gestão interna. Não sou programador profissional: uso o que conheço de dentro da instituição._
+
+_O resto mora no **[devensor.dev](https://devensor.dev)**: venha dar uma olhada._
 
 **On this page · _Nesta página_**
 
