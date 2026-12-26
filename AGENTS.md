@@ -11,5 +11,7 @@
 - "Misc apps" lists his own public repositories that have a page on devensor.dev; forks stay out.
 - Work for the Public Defender's Office has no repository here: each project links to its official page, when it has
   one, and to its page on devensor.dev (`/en/projects/<slug>/` in the English block, `/projetos/<slug>/` in the pt-BR).
+- The index in "About me" links to `#user-content-<heading slug>`: on the profile page GitHub does not scroll to the bare
+  slug. A renamed heading needs its index link changed too.
 - Check the rendering before pushing: `gh api markdown -f mode=markdown -F text=@README.md` gives the HTML GitHub
   shows for a README.

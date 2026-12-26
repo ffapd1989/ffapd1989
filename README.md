@@ -20,9 +20,9 @@ _Programo com IA soluções para a Defensoria Pública do Estado do Rio Grande d
 
 **On this page · _Nesta página_**
 
-- [⚖️ Access to justice · Acesso à justiça](#️-access-to-justice--acesso-à-justiça)
-- [🏛️ Management systems for the Public Defender's Office · Gestão da Defensoria](#️-management-systems-for-the-public-defenders-office--gestão-da-defensoria)
-- [🧰 Misc apps](#-misc-apps)
+- 👉 **[🧰 Misc apps](#user-content--misc-apps)**: this is what is actually on GitHub, and probably what you came here for. _É isso que está no GitHub, e você provavelmente está aqui precisando dessas coisas._
+- [⚖️ Access to justice · Acesso à justiça](#user-content-️-access-to-justice--acesso-à-justiça)
+- [🏛️ Management systems for the Public Defender's Office · Gestão da Defensoria](#user-content-️-management-systems-for-the-public-defenders-office--gestão-da-defensoria)
 
 ---
 
