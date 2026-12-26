@@ -14,9 +14,15 @@
 
 ## 👋 About me · Sobre mim
 
-I use AI to build solutions for the Public Defender's Office of the State of Rio Grande do Sul, Brazil. Everything else lives at **[devensor.dev](https://devensor.dev/en/)**: come take a look.
+I use AI to build solutions for the Public Defender's Office of the State of Rio Grande do Sul, Brazil. In Brazil, public defenders handle civil as well as criminal cases, providing free legal aid to people who cannot afford a lawyer. Everything else lives at **[devensor.dev](https://devensor.dev/en/)**: come take a look.
 
 _Programo com IA soluções para a Defensoria Pública do Estado do Rio Grande do Sul. O resto mora no **[devensor.dev](https://devensor.dev)**: venha dar uma olhada._
+
+**On this page · _Nesta página_**
+
+- [⚖️ Access to justice · Acesso à justiça](#️-access-to-justice--acesso-à-justiça)
+- [🏛️ Management systems for the Public Defender's Office · Gestão da Defensoria](#️-management-systems-for-the-public-defenders-office--gestão-da-defensoria)
+- [🧰 Misc apps](#-misc-apps)
 
 ---
 
@@ -36,7 +42,7 @@ _Meus três projetos principais são extensões de Chrome para o Portal da Defen
 
 ---
 
-## 🏛️ Public Defender's Office management · Gestão da Defensoria
+## 🏛️ Management systems for the Public Defender's Office · Gestão da Defensoria
 
 I also develop and maintain two important management systems for departments of the Public Defender's Office of the State of Rio Grande do Sul, Brazil, in collaboration with the IT Directorate's systems unit.
 
