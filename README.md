@@ -14,21 +14,21 @@
 
 ## 👋 About me · Sobre mim
 
-I use AI to build solutions for the Public Defender's Office of Rio Grande do Sul, Brazil. Everything else lives at **[devensor.dev](https://devensor.dev/en/)**: come take a look.
+I use AI to build solutions for the Public Defender's Office of the State of Rio Grande do Sul, Brazil. Everything else lives at **[devensor.dev](https://devensor.dev/en/)**: come take a look.
 
-_Programo com IA soluções para a Defensoria Pública do Rio Grande do Sul. O resto mora no **[devensor.dev](https://devensor.dev)**: venha dar uma olhada._
+_Programo com IA soluções para a Defensoria Pública do Estado do Rio Grande do Sul. O resto mora no **[devensor.dev](https://devensor.dev)**: venha dar uma olhada._
 
 ---
 
 ## ⚖️ Access to justice · Acesso à justiça
 
-My three main projects are Chrome extensions for the Public Defender's Office Portal, the system where defenders, staff, interns and residents spend their day.
+My three main projects are Chrome extensions for the Portal of the Public Defender's Office of the State of Rio Grande do Sul, Brazil: the system where defenders, staff, interns and residents spend their day.
 
 - **[Fala Tu](https://portal-ia.defensoria.rs.def.br/portalwithlasers/fala-tu)**: speak during the appointment, and it knows whether it is a _relato_, _providência_ or _cota_ and writes in the style of each field of the Portal. More on [devensor.dev](https://devensor.dev/en/projects/fala-tu/).
 - **[Advanced multi-select filter](https://portal-ia.defensoria.rs.def.br/portalwithlasers/filtro-multisseletor)**: combined filters and batch actions on the Portal's list of court notices, for anyone who receives them in high volume. More on [devensor.dev](https://devensor.dev/en/projects/pwl-filtro-multisseletor/).
 - **[PowerToys](https://portal-ia.defensoria.rs.def.br/portalwithlasers/powertoys)**: a prototype lab for the Portal, with more than 40 features tested by the people who use them. Some are already official features. More on [devensor.dev](https://devensor.dev/en/projects/portalwithlasers-powertoys/).
 
-_Meus três projetos principais são extensões de Chrome para o Portal da Defensoria Pública, o sistema em que defensores(as), servidores(as), estagiários(as) e residentes passam o dia._
+_Meus três projetos principais são extensões de Chrome para o Portal da Defensoria Pública do Estado do Rio Grande do Sul, o sistema em que defensores(as), servidores(as), estagiários(as) e residentes passam o dia._
 
 - _**[Fala Tu](https://portal-ia.defensoria.rs.def.br/portalwithlasers/fala-tu)**: fale no atendimento, e ele sabe se é relato, providência ou cota e escreve do jeito de cada campo do Portal. Mais no [devensor.dev](https://devensor.dev/projetos/fala-tu/)._
 - _**[Filtro multisseletor avançado](https://portal-ia.defensoria.rs.def.br/portalwithlasers/filtro-multisseletor)**: filtros combinados e ações em lote na lista de intimações do Portal, para quem recebe intimação em volume. Mais no [devensor.dev](https://devensor.dev/projetos/pwl-filtro-multisseletor/)._
@@ -38,12 +38,12 @@ _Meus três projetos principais são extensões de Chrome para o Portal da Defen
 
 ## 🏛️ Public defense management · Gestão da Defensoria
 
-I also develop and maintain two important management systems for departments of the Public Defender's Office, in collaboration with the IT Directorate's systems unit.
+I also develop and maintain two important management systems for departments of the Public Defender's Office of the State of Rio Grande do Sul, Brazil, in collaboration with the IT Directorate's systems unit.
 
 - **[Completivos](https://devensor.dev/en/projects/completivos/)**: HR management for better-targeted substitutions, with an active search for who can take each one. More on [devensor.dev](https://devensor.dev/en/projects/completivos/).
 - **[Centrais](https://devensor.dev/en/projects/centrais/)**: assigns defenders to urgent matters outside court hours, from sign-up to payment. More on [devensor.dev](https://devensor.dev/en/projects/centrais/).
 
-_Também desenvolvo e mantenho, em colaboração com a unidade de sistemas da DTI, dois sistemas setoriais de gestão importantes para a Defensoria Pública._
+_Também desenvolvo e mantenho, em colaboração com a unidade de sistemas da DTI, dois sistemas setoriais de gestão importantes para a Defensoria Pública do Estado do Rio Grande do Sul._
 
 - _**[Completivos](https://devensor.dev/projetos/completivos/)**: gerenciamento de RH para substituições mais assertivas, com busca ativa por quem pode fazer cada uma. Mais no [devensor.dev](https://devensor.dev/projetos/completivos/)._
 - _**[Centrais](https://devensor.dev/projetos/centrais/)**: alocação de defensores(as) para atendimentos de urgência no contraturno forense, desde a inscrição até o pagamento. Mais no [devensor.dev](https://devensor.dev/projetos/centrais/)._
