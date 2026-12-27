@@ -16,9 +16,13 @@
 
 I have been a public defender since 2017, and I use AI to build solutions for the Public Defender's Office of the State of Rio Grande do Sul, Brazil: access-to-justice tools, data dashboards and internal management systems. I am not a professional programmer: I draw on what I know from inside the institution. In Brazil, public defenders handle civil as well as criminal cases, providing free legal aid to people who cannot afford a lawyer.
 
+For fun and as a personal challenge, I have also been trying my hand at building software with AI for myself: utilities and Stream Deck plugins that make some part of my life as a computer user easier, from home automation to repetitive tasks, sparing me what I never feel like doing and making things more accessible.
+
 Everything else lives at **[devensor.dev](https://devensor.dev/en/)**: come take a look.
 
 _Sou Defensor Público desde 2017 e programo com IA soluções para a Defensoria Pública do Estado do Rio Grande do Sul: ferramentas de acesso à justiça, painéis de dados e sistemas de gestão interna. Não sou programador profissional: uso o que conheço de dentro da instituição._
+
+_Por diversão e como desafio pessoal, também venho tentando fazer software com IA para mim mesmo: utilitários e plugins de Stream Deck que facilitam algum aspecto da minha vida de usuário, da automação residencial às tarefas repetitivas, aliviando preguiças e gerando acessibilidade._
 
 _O resto mora no **[devensor.dev](https://devensor.dev)**: venha dar uma olhada._
 
